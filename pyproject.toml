@@ -1,0 +1,46 @@
+[project]
+name = "safecity"
+version = "0.1.0"
+description = "SafeCity – Dashboard sécurité urbaine (Open Data + IA)"
+requires-python = ">=3.10"
+
+dependencies = [
+  # Data
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "requests>=2.31",
+  "pyarrow>=14",
+
+  # Geo
+  "geopandas>=0.14",
+  "shapely>=2.0",
+  "pyproj>=3.6",
+  "fiona>=1.9",
+
+  # UI & Viz
+  "streamlit>=1.31",
+  "plotly>=5.18",
+
+  # IA
+  "litellm>=1.40",
+  "python-dotenv>=1.0",
+
+  # API
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+
+  # Export PDF
+  "reportlab>=4.0",
+
+  # INSEE .xls
+  "xlrd>=2.0.1",
+
+  # Tests
+  "pytest>=8.0"
+]
+
+[tool.setuptools]
+packages = ["pipeline", "utils"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
