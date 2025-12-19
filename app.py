@@ -189,7 +189,7 @@ if st.button("Répondre") and q.strip():
         st.success(ans)
 
 # ---- Report AFTER chatbot ----
-st.subheader("🧾 Rapport automatique — par Hajar Berouag")
+st.subheader("🧾 Rapport automatique — ")
 st.write("Génère un mini-rapport actionnable : tendance France, focus département, et recommandations.")
 
 if st.button("Générer le rapport"):
@@ -204,12 +204,12 @@ if st.button("Générer le rapport"):
         st.write(report)
 
         pdf_bytes = build_pdf(
-            title=f"SafeCity — Rapport ({ind_sel}, {year_sel}) — Hajar Berouag",
-            lines=[f"Rapport — par Hajar Berouag", "", context, "", report],
+            title=f"SafeCity — Rapport ({ind_sel}, {year_sel}) —",
+            lines=[f"Rapport", "", context, "", report],
         )
         st.download_button(
             "📥 Télécharger le PDF",
             data=pdf_bytes,
-            file_name="safecity_rapport_hajar_berouag.pdf",
+            file_name="safecity_rapport.pdf",
             mime="application/pdf",
         )
